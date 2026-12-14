@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.shardsofeldmere.game",
+    "sha256_cert_fingerprints": ["2F:04:00:44:86:04:3E:DD:E4:3A:55:5B:B5:E2:26:FE:CD:48:86:FE:F9:B2:82:10:FA:23:36:8E:83:58:7D:F0"]
+  }
+}]
